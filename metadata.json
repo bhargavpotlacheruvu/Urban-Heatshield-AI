@@ -1,0 +1,6 @@
+{
+  "name": "Urban HeatShield AI",
+  "description": "Physics-Informed Geospatial AI Platform for Urban Heat Mitigation in India",
+  "requestFramePermissions": [],
+  "majorCapabilities": ["MAJOR_CAPABILITY_SERVER_SIDE_GEMINI_API"]
+}
